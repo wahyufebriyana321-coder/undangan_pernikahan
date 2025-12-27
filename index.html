@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Ahmad & Aisyah</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Opening -->
+<section class="opening">
+    <div class="card">
+        <p>The Wedding Of</p>
+        <h1>Ahmad & Aisyah</h1>
+        <span>20 April 2026</span>
+        <button onclick="openInvite()">Buka Undangan</button>
+    </div>
+</section>
+
+<!-- Main Content -->
+<section class="main" id="main">
+    <button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+    <h2>Assalamu’alaikum Wr. Wb.</h2>
+    <p class="text">
+        Dengan memohon rahmat dan ridho Allah SWT,
+        kami mengundang Bapak/Ibu/Saudara/i
+        untuk menghadiri pernikahan kami.
+    </p>
+
+    <div class="couple">
+        <div>
+            <h1>Ahmad Fauzi</h1>
+            <p>Putra Bapak Hardianto & Ibu Yanti</p>
+        </div>
+        <span>&</span>
+        <div>
+            <h1>Aisyah Putri</h1>
+            <p>Putri Bapak Ahmad sopyan & Ibu lastri</p>
+        </div>
+    </div>
+
+    <!-- Countdown -->
+    <h3>Menuju Hari Bahagia</h3>
+    <div class="countdown" id="countdown"></div>
+
+    <!-- Event -->
+    <div class="event">
+        <h3>Akad Nikah</h3>
+        <p>🗓 Minggu, 20 April 2026<br>⏰ 09.00 WIB<br>📍 Masjid Agung Kota</p>
+
+        <h3>Resepsi</h3>
+        <p>🗓 Minggu, 20 April 2026<br>⏰ 11.00 WIB – Selesai<br>📍 Gedung Serbaguna Kota</p>
+    </div>
+
+    <!-- Maps -->
+    <a class="btn" href="https://maps.google.com" target="_blank">📍 Lihat Lokasi</a>
+
+    <!-- RSVP -->
+    <a class="btn wa" href="https://wa.me/6281272441708?text=Assalamu’alaikum%20saya%20akan%20hadir" target="_blank">
+        💬 Konfirmasi Kehadiran
+    </a>
+
+    <p class="closing">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami
+        apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
+    </p>
+
+    <h4>Wassalamu’alaikum Wr. Wb.</h4>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

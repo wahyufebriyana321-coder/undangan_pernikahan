@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #f6f6f6, #ffffff);
+    color: #333;
+}
+
+/* Opening */
+.opening {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1529634806980-85c1d17d32b0') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.2);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+.card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.card button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #c9a24d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Main */
+.main {
+    display: none;
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    border: none;
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.couple {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+}
+
+.couple h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.countdown {
+    font-size: 22px;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.event {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #c9a24d;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.wa {
+    background: #25D366;
+}
+
+.closing {
+    margin-top: 30px;
+    font-style: italic;
+}
